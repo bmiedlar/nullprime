@@ -1,3 +1,6 @@
 * text=auto eol=lf
 *.csv text eol=lf
 study2/registered/* -text
+study2b/registered/* -text
+study2b/PREREGISTRATION-STUDY2B.md -text
+study2b/SHA256SUMS.txt -text
